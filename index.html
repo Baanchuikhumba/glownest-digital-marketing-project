@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlowNest | Simple Skincare</title>
+<style>
+:root{--green:#254638;--sage:#e8eee5;--cream:#fbf8f1;--muted:#5e6d63}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--green);line-height:1.6}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#fff}
+.logo{font-size:24px;font-weight:800;letter-spacing:2px}nav a{color:var(--green);text-decoration:none;margin-left:22px;font-weight:600}
+.hero{padding:85px 8%;background:linear-gradient(110deg,#e8eee5,#f7eee2);display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.05;margin:12px 0}.tag{font-weight:bold;letter-spacing:2px;text-transform:uppercase;color:#69806d}
+p{color:var(--muted)}.button{display:inline-block;margin-top:15px;padding:13px 22px;background:var(--green);color:white;text-decoration:none;border-radius:7px;font-weight:bold}
+.visual{min-height:300px;border-radius:24px;background:#cbd9c5;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}
+.bottle{width:110px;height:190px;border-radius:18px 18px 25px 25px;background:#f8f5ec;border:3px solid #829681;display:flex;align-items:center;justify-content:center;font-weight:bold;box-shadow:12px 15px 0 #a8bba5}
+section{padding:65px 8%}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;padding:25px;border-radius:15px;border:1px solid #e5e8df}
+.card h3{margin-top:0}.note{font-size:13px;background:#f1eee5;padding:16px;border-radius:10px}
+footer{padding:28px 8%;background:#254638;color:white}footer p{color:#e2e9e0}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding:55px 7%}.cards{grid-template-columns:1fr}nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="logo">GLOWNEST</div><nav><a href="#routine">The routine</a><a href="#about">About</a></nav></header>
+<main>
+<div class="hero">
+<div><div class="tag">A student campaign concept</div><h1>Simple skincare.<br>Natural confidence.</h1><p>Meet a proposed beginner-friendly skincare routine built around three everyday steps: cleanse, moisturise and protect during the day.</p><a class="button" href="#routine">Explore the routine</a></div>
+<div class="visual"><div class="bottle">GLOW<br>NEST</div></div>
+</div>
+<section id="routine"><div class="tag">The basics</div><h2>A routine made simple</h2><div class="cards">
+<div class="card"><h3>01 · Cleanse</h3><p>A face wash is the first step in a basic skincare routine. Follow the directions on the product label.</p></div>
+<div class="card"><h3>02 · Moisturise</h3><p>A moisturiser helps support skin comfort. Choose a product that suits your own needs.</p></div>
+<div class="card"><h3>03 · Protect</h3><p>Use sunscreen during daytime as directed on its label, and follow appropriate sun-protection guidance.</p></div>
+</div></section>
+<section id="about"><div class="tag">About GlowNest</div><h2>Clear information. Less confusion.</h2><p>GlowNest is a fictional skincare brand created as part of a student digital marketing project. This sample page demonstrates a campaign landing page and does not sell products or collect personal information.</p><div class="note"><strong>Academic project notice:</strong> GlowNest is hypothetical. Product descriptions and campaign content are examples for educational demonstration only. No medical or guaranteed skincare claims are made.</div></section>
+</main>
+<footer><strong>GLOWNEST</strong><p>Simple Skincare. Natural Confidence.</p><p>Student digital marketing project · Fictional brand</p></footer>
+</body></html>
